@@ -1,0 +1,194 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 960
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.92,0:00:17.05,Default,,0,0,0,,No!
+Dialogue: 0,0:00:23.34,0:00:27.59,Default,,0,0,0,,This is insurrection, you know!\NHey! I'm talking to you!
+Dialogue: 0,0:00:28.76,0:00:30.59,Default,,0,0,0,,Hey!
+Dialogue: 0,0:00:31.51,0:00:33.09,Default,,0,0,0,,No!
+Dialogue: 0,0:00:34.76,0:00:37.18,Default,,0,0,0,,Are you okay?\NWhat happened up there, Gretchen?
+Dialogue: 0,0:00:37.84,0:00:40.72,Default,,0,0,0,,Who does Orsino think he is\Ninvading Lyssia?
+Dialogue: 0,0:00:40.80,0:00:43.18,Default,,0,0,0,,It's hardly an invasion.
+Dialogue: 0,0:00:43.26,0:00:47.51,Default,,0,0,0,,It's like the Horselords\Nopened the stable door and invited us…
+Dialogue: 0,0:01:09.59,0:01:12.34,Default,,0,0,0,,Come on, spread out! Find the Wolf, now!
+Dialogue: 0,0:01:36.17,0:01:37.38,Default,,0,0,0,,Keep looking!
+Dialogue: 0,0:01:41.09,0:01:44.72,Default,,0,0,0,,Banged up like some common bandit.
+Dialogue: 0,0:01:44.80,0:01:46.80,Default,,0,0,0,,I can't believe they've locked you up too.
+Dialogue: 0,0:01:46.88,0:01:49.13,Default,,0,0,0,,{\an8}Lucas isn't taking any chances.
+Dialogue: 0,0:01:54.21,0:01:56.71,Default,,0,0,0,,I, uh, trust your appetites have returned?
+Dialogue: 0,0:01:56.80,0:02:00.88,Default,,0,0,0,,Chef has prepared a delightful selection\Nof finely smoked cheeses--
+Dialogue: 0,0:02:02.46,0:02:04.54,Default,,0,0,0,,I'm trying to keep things civil.
+Dialogue: 0,0:02:04.63,0:02:08.17,Default,,0,0,0,,Civil? We're prisoners here,\Nand you're serving a cheese board?
+Dialogue: 0,0:02:10.55,0:02:13.93,Default,,0,0,0,,So if you're the waiter now,\Nwho is running Cape Gala?
+Dialogue: 0,0:02:15.76,0:02:19.55,Default,,0,0,0,,I can't wait to see my father's face\Nwhen we march into Highcliff.
+Dialogue: 0,0:02:19.63,0:02:22.67,Default,,0,0,0,,Your father has lost his touch.
+Dialogue: 0,0:02:22.76,0:02:26.26,Default,,0,0,0,,He allowed Lyssia to fall to our enemies.
+Dialogue: 0,0:02:26.34,0:02:30.51,Default,,0,0,0,,You can be trusted to keep order\Nhere in my absence, Vankaskan?
+Dialogue: 0,0:02:30.59,0:02:31.92,Default,,0,0,0,,Of course.
+Dialogue: 0,0:02:32.01,0:02:35.39,Default,,0,0,0,,I've placed a king's ransom\Non Drew Ferran's head.
+Dialogue: 0,0:02:35.46,0:02:38.46,Default,,0,0,0,,Find him, and force him to confess
+Dialogue: 0,0:02:39.17,0:02:40.00,Default,,0,0,0,,to treason.
+Dialogue: 0,0:02:40.51,0:02:43.43,Default,,0,0,0,,We need him\Nto renounce his claim to the throne.
+Dialogue: 0,0:02:43.51,0:02:46.64,Default,,0,0,0,,It's the only way we end this uprising.
+Dialogue: 0,0:02:50.17,0:02:52.50,Default,,0,0,0,,Once Drew has made his confession--
+Dialogue: 0,0:02:52.59,0:02:56.76,Default,,0,0,0,,Don't worry.\NIt will be the very last thing he does.
+Dialogue: 0,0:03:05.09,0:03:09.88,Default,,0,0,0,,Come on, stop milking it and wake up.\NThen I can go and find my friends.
+Dialogue: 0,0:03:09.96,0:03:13.75,Default,,0,0,0,,How did two kids from the Cold Coast\Nend up in a mess like this, eh?
+Dialogue: 0,0:03:26.80,0:03:30.22,Default,,0,0,0,,Oh, mate. You need a magister to fix you.
+Dialogue: 0,0:03:30.80,0:03:33.09,Default,,0,0,0,,There's only one place\Nwe're gonna find one.
+Dialogue: 0,0:03:34.09,0:03:37.30,Default,,0,0,0,,Keep your eyes peeled.\NThe Wolf could be anywhere.
+Dialogue: 0,0:03:45.21,0:03:46.29,Default,,0,0,0,,Here!
+Dialogue: 0,0:03:47.13,0:03:50.30,Default,,0,0,0,,One of ours! We need a magister!
+Dialogue: 0,0:04:06.84,0:04:09.63,Default,,0,0,0,,No! Your Majesty, this way!
+Dialogue: 0,0:04:21.63,0:04:23.42,Default,,0,0,0,,You saved my life, Hector.
+Dialogue: 0,0:04:25.55,0:04:27.97,Default,,0,0,0,,You would've done the same for me,\NYour Majesty.
+Dialogue: 0,0:04:28.05,0:04:31.09,Default,,0,0,0,,We should keep moving.\NThe Bastians are swarming the city.
+Dialogue: 0,0:04:31.17,0:04:34.30,Default,,0,0,0,,Uh, yes. Just-- I just need these.
+Dialogue: 0,0:04:34.38,0:04:38.01,Default,,0,0,0,,Hector, we came here to seek shelter,\Nnot browse your books.
+Dialogue: 0,0:04:38.09,0:04:41.63,Default,,0,0,0,,Not just any book, Your Majesty.\NIt's my life's work.
+Dialogue: 0,0:04:46.34,0:04:48.67,Default,,0,0,0,,She's onto you, brother.
+Dialogue: 0,0:04:49.38,0:04:50.21,Default,,0,0,0,,What's this?
+Dialogue: 0,0:04:50.30,0:04:51.68,Default,,0,0,0,,They all are.
+Dialogue: 0,0:04:51.76,0:04:54.14,Default,,0,0,0,,Necromancy. Hector…
+Dialogue: 0,0:04:54.21,0:04:55.79,Default,,0,0,0,,Your Majesty, please understand.
+Dialogue: 0,0:04:55.88,0:04:57.26,Default,,0,0,0,,I had to help my friends.
+Dialogue: 0,0:04:57.34,0:04:59.55,Default,,0,0,0,,- It's forbidden.\N- Yes, but you don't understand.
+Dialogue: 0,0:04:59.63,0:05:03.88,Default,,0,0,0,,Sixteen years\NI spent under the spell of dark magic.
+Dialogue: 0,0:05:03.96,0:05:06.34,Default,,0,0,0,,Sixteen years!
+Dialogue: 0,0:05:06.42,0:05:09.55,Default,,0,0,0,,Most of Drew's life,\Nand all of Lucas's too.
+Dialogue: 0,0:05:10.13,0:05:12.96,Default,,0,0,0,,Promise me you will stop this. Promise me.
+Dialogue: 0,0:05:27.63,0:05:29.38,Default,,0,0,0,,The Bastians, they're here!
+Dialogue: 0,0:05:29.46,0:05:30.75,Default,,0,0,0,,Guard the window.
+Dialogue: 0,0:05:30.84,0:05:32.67,Default,,0,0,0,,We're surrounded!
+Dialogue: 0,0:05:38.13,0:05:40.34,Default,,0,0,0,,Vanmorten, are your men in position?
+Dialogue: 0,0:05:40.42,0:05:44.59,Default,,0,0,0,,Your Majesty,\Nyou saw Lord Orsino's message.
+Dialogue: 0,0:05:44.67,0:05:48.00,Default,,0,0,0,,We are to wait for his arrival\Nbefore we attack.
+Dialogue: 0,0:05:48.09,0:05:50.55,Default,,0,0,0,,This is no time to be reckless.
+Dialogue: 0,0:05:50.63,0:05:53.55,Default,,0,0,0,,Reckless? I'm taking back my city.
+Dialogue: 0,0:05:54.42,0:05:57.00,Default,,0,0,0,,Watch and learn, old friend.
+Dialogue: 0,0:06:27.21,0:06:29.25,Default,,0,0,0,,What are your men\Nstill doing here, Harker?
+Dialogue: 0,0:06:29.34,0:06:30.63,Default,,0,0,0,,The city's lost.
+Dialogue: 0,0:06:30.71,0:06:32.25,Default,,0,0,0,,Save yourselves!
+Dialogue: 0,0:06:35.80,0:06:38.38,Default,,0,0,0,,You and me, Bergan. Let's settle this.
+Dialogue: 0,0:06:59.34,0:07:03.38,Default,,0,0,0,,You may win this battle,\Nbut you'll never win the war.
+Dialogue: 0,0:07:03.46,0:07:06.71,Default,,0,0,0,,The Wolf is strong,\Nstronger than you think.
+Dialogue: 0,0:07:06.80,0:07:09.80,Default,,0,0,0,,And the Bear is old and weak.
+Dialogue: 0,0:07:10.67,0:07:14.34,Default,,0,0,0,,This is no contest. It's a mercy kill.
+Dialogue: 0,0:07:17.26,0:07:18.97,Default,,0,0,0,,No!
+Dialogue: 0,0:07:29.34,0:07:30.88,Default,,0,0,0,,This way, my friends!
+Dialogue: 0,0:07:31.67,0:07:34.75,Default,,0,0,0,,Head to the Garden of the Dead.\NI'll cover you.
+Dialogue: 0,0:07:35.67,0:07:36.67,Default,,0,0,0,,Move!
+Dialogue: 0,0:07:42.84,0:07:44.97,Default,,0,0,0,,Trust me. Lucas will pay.
+Dialogue: 0,0:07:45.05,0:07:47.26,Default,,0,0,0,,My brother will sort him out.\NYou mark my words.
+Dialogue: 0,0:07:48.21,0:07:51.00,Default,,0,0,0,,Whitley… About Broghan.
+Dialogue: 0,0:07:51.51,0:07:54.01,Default,,0,0,0,,There's…\NThere's something I need to tell--
+Dialogue: 0,0:07:59.26,0:08:01.43,Default,,0,0,0,,Uh, don't mind me.
+Dialogue: 0,0:08:01.51,0:08:04.14,Default,,0,0,0,,Just here to collect the empties.
+Dialogue: 0,0:08:05.26,0:08:07.76,Default,,0,0,0,,Is there no end to your talents?\NAny sign of Drew?
+Dialogue: 0,0:08:07.84,0:08:09.09,Default,,0,0,0,,He'd do well to run.
+Dialogue: 0,0:08:09.17,0:08:13.38,Default,,0,0,0,,Orsino has put a bounty on his head\Nthat would buy any man his own castle.
+Dialogue: 0,0:08:14.09,0:08:15.09,Default,,0,0,0,,No.
+Dialogue: 0,0:08:15.17,0:08:18.46,Default,,0,0,0,,- Drew's people would not betray him.\N- Better hope you're right.
+Dialogue: 0,0:08:24.76,0:08:26.14,Default,,0,0,0,,For all your sakes.
+Dialogue: 0,0:08:38.51,0:08:40.22,Default,,0,0,0,,Leaving so soon?
+Dialogue: 0,0:08:43.21,0:08:46.00,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:08:46.09,0:08:47.88,Default,,0,0,0,,Removing the dead, my lord.
+Dialogue: 0,0:08:47.96,0:08:49.29,Default,,0,0,0,,Leave them here.
+Dialogue: 0,0:08:49.38,0:08:50.55,Default,,0,0,0,,Leave them?
+Dialogue: 0,0:08:50.63,0:08:53.76,Default,,0,0,0,,They may yet prove useful to me.
+Dialogue: 0,0:09:03.96,0:09:07.21,Default,,0,0,0,,It's not good, my lord.\NThey're coming through!
+Dialogue: 0,0:09:15.80,0:09:19.63,Default,,0,0,0,,I am the Queen of Westland,\Nthe White Wolf of Shadowhaven.
+Dialogue: 0,0:09:19.71,0:09:22.34,Default,,0,0,0,,If I die, I take you with me.
+Dialogue: 0,0:09:36.55,0:09:37.68,Default,,0,0,0,,Vega!
+Dialogue: 0,0:09:37.76,0:09:41.76,Default,,0,0,0,,The last boat out of hell\Nis ready to go. Any takers?
+Dialogue: 0,0:09:41.84,0:09:44.05,Default,,0,0,0,,Ugh. Always so dramatic.
+Dialogue: 0,0:09:44.13,0:09:46.55,Default,,0,0,0,,What are you waiting for?\NThe city is lost.
+Dialogue: 0,0:09:50.21,0:09:52.88,Default,,0,0,0,,Just like old times, eh, Your Majesty?
+Dialogue: 0,0:10:17.17,0:10:19.05,Default,,0,0,0,,Look out!
+Dialogue: 0,0:10:23.17,0:10:26.55,Default,,0,0,0,,I don't know what that was,\Nbut you should do it more often.
+Dialogue: 0,0:10:28.46,0:10:30.21,Default,,0,0,0,,What did you just do to me?
+Dialogue: 0,0:10:50.09,0:10:51.80,Default,,0,0,0,,Stupid lock.
+Dialogue: 0,0:10:53.51,0:10:55.47,Default,,0,0,0,,- I don't like this.\N- We noticed.
+Dialogue: 0,0:10:55.55,0:10:59.72,Default,,0,0,0,,I mean you. You were never this quiet.\NThere's something you're not telling me.
+Dialogue: 0,0:11:00.71,0:11:03.46,Default,,0,0,0,,I know it's been awkward between us\Nfor a while now, and…
+Dialogue: 0,0:11:04.05,0:11:07.01,Default,,0,0,0,,If it's because of Drew,\Nyou really shouldn't even bother.
+Dialogue: 0,0:11:07.09,0:11:08.76,Default,,0,0,0,,Whitley, it's you he likes.
+Dialogue: 0,0:11:10.09,0:11:14.59,Default,,0,0,0,,And he's all yours. Honestly.\NI'm happy for you, both of you.
+Dialogue: 0,0:11:14.67,0:11:16.42,Default,,0,0,0,,But what about you? I mean…
+Dialogue: 0,0:11:16.51,0:11:19.89,Default,,0,0,0,,You've wanted to be queen\Never since you could snap your fingers.
+Dialogue: 0,0:11:19.96,0:11:22.71,Default,,0,0,0,,I've seen enough throne rooms\Nto last me a lifetime.
+Dialogue: 0,0:11:22.80,0:11:24.34,Default,,0,0,0,,And me and Drew would never work.
+Dialogue: 0,0:11:27.38,0:11:30.38,Default,,0,0,0,,I don't want anything\Nto ever come between us again.
+Dialogue: 0,0:11:30.46,0:11:31.92,Default,,0,0,0,,No more secrets.
+Dialogue: 0,0:11:32.76,0:11:37.26,Default,,0,0,0,,- Look, Whitley… I need to talk to you ab--\N- Now, about that lock.
+Dialogue: 0,0:11:51.59,0:11:53.42,Default,,0,0,0,,Spin the dial three clicks to the right.
+Dialogue: 0,0:11:55.01,0:11:58.34,Default,,0,0,0,,Now, four more to the left.
+Dialogue: 0,0:11:58.42,0:11:59.63,Default,,0,0,0,,Then two to the right.
+Dialogue: 0,0:12:07.84,0:12:09.22,Default,,0,0,0,,Now, let's get out of here.
+Dialogue: 0,0:12:11.84,0:12:12.72,Default,,0,0,0,,Come on!
+Dialogue: 0,0:12:22.51,0:12:23.39,Default,,0,0,0,,Drew!
+Dialogue: 0,0:12:26.92,0:12:28.25,Default,,0,0,0,,Let's get you out of here.
+Dialogue: 0,0:12:28.34,0:12:31.84,Default,,0,0,0,,Listen, there's a servant's tunnel leads\Ndown to a jetty where there's a boat.
+Dialogue: 0,0:12:31.92,0:12:35.46,Default,,0,0,0,,Looks like most of the Bastians have left,\Nbut let me check the coast is clear.
+Dialogue: 0,0:12:36.71,0:12:37.71,Default,,0,0,0,,Come on!
+Dialogue: 0,0:12:38.46,0:12:40.88,Default,,0,0,0,,Wait! We need to get Broghan first.
+Dialogue: 0,0:12:43.21,0:12:44.75,Default,,0,0,0,,- Whitley.\N- What are you doing?
+Dialogue: 0,0:12:44.84,0:12:46.05,Default,,0,0,0,,We need to bust him out.
+Dialogue: 0,0:12:46.13,0:12:47.88,Default,,0,0,0,,- You can't.\N- What do you mean?
+Dialogue: 0,0:12:47.96,0:12:49.00,Default,,0,0,0,,I'm sorry, Whitley.
+Dialogue: 0,0:12:49.09,0:12:50.84,Default,,0,0,0,,Don't! He's my brother.
+Dialogue: 0,0:12:50.92,0:12:53.55,Default,,0,0,0,,And he's up there right now,\Nand he needs our help.
+Dialogue: 0,0:12:53.63,0:12:54.59,Default,,0,0,0,,He's gone.
+Dialogue: 0,0:12:55.17,0:12:56.59,Default,,0,0,0,,Lucas killed him.
+Dialogue: 0,0:12:59.92,0:13:03.13,Default,,0,0,0,,You knew Broghan was dead,\Nand you said nothing?
+Dialogue: 0,0:13:03.21,0:13:06.79,Default,,0,0,0,,I didn't know how!\NHe was protecting me from Lucas.
+Dialogue: 0,0:13:06.88,0:13:08.05,Default,,0,0,0,,It was my fault.
+Dialogue: 0,0:13:10.59,0:13:11.80,Default,,0,0,0,,I need to see him.
+Dialogue: 0,0:13:11.88,0:13:13.88,Default,,0,0,0,,- Whitley!\N- Let go of me!
+Dialogue: 0,0:13:13.96,0:13:17.29,Default,,0,0,0,,- No! I'm not losing you too.\N- Let--
+Dialogue: 0,0:13:19.09,0:13:20.38,Default,,0,0,0,,Come on, let's go!
+Dialogue: 0,0:13:20.96,0:13:23.17,Default,,0,0,0,,We need to leave. Now.
+Dialogue: 0,0:13:24.51,0:13:25.39,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:13:31.26,0:13:32.43,Default,,0,0,0,,Come on, come on.
+Dialogue: 0,0:13:32.51,0:13:35.76,Default,,0,0,0,,Now, listen. We take this boat\Nto the docks of Cape Gala,
+Dialogue: 0,0:13:35.84,0:13:39.92,Default,,0,0,0,,then we hit the Talstaff Road\Nand don't stop running. Come on.
+Dialogue: 0,0:13:44.13,0:13:46.88,Default,,0,0,0,,- Let's get you out of here, yeah?\N- Thank you.
+Dialogue: 0,0:14:03.46,0:14:04.29,Default,,0,0,0,,Drew!
+Dialogue: 0,0:14:05.51,0:14:07.97,Default,,0,0,0,,- What have you done?\N- What must be done.
+Dialogue: 0,0:14:26.26,0:14:29.05,Default,,0,0,0,,Hurry! The enemy is at the sea gate!
+Dialogue: 0,0:14:31.67,0:14:34.13,Default,,0,0,0,,And death's bell tolls.
+Dialogue: 0,0:14:34.21,0:14:37.46,Default,,0,0,0,,All hands, make sail!
+Dialogue: 0,0:14:37.55,0:14:43.09,Default,,0,0,0,,Come on! That's it, boys! Full sail ahead!
+Dialogue: 0,0:15:05.21,0:15:06.63,Default,,0,0,0,,Keep moving!
+Dialogue: 0,0:15:13.84,0:15:17.17,Default,,0,0,0,,Follow the others to the tunnels! Hurry!
+Dialogue: 0,0:15:20.84,0:15:24.59,Default,,0,0,0,,You're finished, old Bear.\NNowhere left to run.
+Dialogue: 0,0:15:25.17,0:15:27.59,Default,,0,0,0,,Follow them! Kill them all!
+Dialogue: 0,0:16:10.84,0:16:12.88,Default,,0,0,0,,You're trapped.
+Dialogue: 0,0:16:12.96,0:16:17.17,Default,,0,0,0,,Just you and me, the traitor and the king.
+Dialogue: 0,0:16:20.96,0:16:23.63,Default,,0,0,0,,I'll execute you myself.
+Dialogue: 0,0:16:26.67,0:16:28.71,Default,,0,0,0,,Sorry to disappoint you.
+Dialogue: 0,0:16:55.34,0:16:58.22,Default,,0,0,0,,- What?\N- It's all there. No need to count it.
+Dialogue: 0,0:16:58.30,0:17:01.18,Default,,0,0,0,,Now be on your way.\NI have business to attend to.
+Dialogue: 0,0:17:03.59,0:17:05.17,Default,,0,0,0,,I'm sorry, Drew.
+Dialogue: 0,0:17:05.26,0:17:07.26,Default,,0,0,0,,I owe it to my people.
+Dialogue: 0,0:17:10.01,0:17:14.76,Default,,0,0,0,,Oh, every man has his price,\NDrew, even a Werelord.
+Dialogue: 0,0:17:14.84,0:17:19.38,Default,,0,0,0,,And thanks to that treacherous old Ram,\Nall of your friends are now dead.
+Dialogue: 0,0:17:20.63,0:17:21.84,Default,,0,0,0,,You're lying, Rat.
+Dialogue: 0,0:17:21.92,0:17:23.92,Default,,0,0,0,,Am I?
+Dialogue: 0,0:17:26.17,0:17:27.13,Default,,0,0,0,,Prove it.
+Dialogue: 0,0:17:30.71,0:17:33.25,Default,,0,0,0,,No!
+Dialogue: 0,0:17:33.34,0:17:34.38,Default,,0,0,0,,They can't be.
+Dialogue: 0,0:17:35.21,0:17:36.63,Default,,0,0,0,,I don't believe it!
+Dialogue: 0,0:17:36.71,0:17:38.67,Default,,0,0,0,,You need more proof?
+Dialogue: 0,0:17:38.76,0:17:42.14,Default,,0,0,0,,I do like to give the people\Nwhat they want.
+Dialogue: 0,0:17:55.26,0:17:56.93,Default,,0,0,0,,Broghan?
